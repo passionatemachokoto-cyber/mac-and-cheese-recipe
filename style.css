@@ -1,0 +1,81 @@
+
+
+
+
+/* 1. TARGETING THE BODY (The whole page) */
+body {
+    background-color: #fdf6e3; /* A nice creamy background color */
+    font-family: Arial, sans-serif; /* Changes the font from Times New Roman */
+    color: #333333; /* Dark grey text (easier on the eyes than pure black) */
+    max-width: 800px; /* Stops the page from stretching too wide on big screens */
+    margin: 0 auto; /* Centers the whole page on the screen */
+    padding: 20px; /* Adds breathing room around the edges */
+}
+
+/* 2. TARGETING HEADINGS */
+h1 {
+    color: #d35400; /* A cheesy orange color */
+    text-align: center; /* Centers the title */
+    text-transform: uppercase; /* Makes all letters uppercase */
+}
+
+h2 {
+    color: #e67e22; /* A lighter orange for subtitles */
+    border-bottom: 2px solid #d35400; /* Adds a line under the H2s */
+    padding-bottom: 5px;
+}
+
+/* 3. TARGETING THE IMAGE */
+img {
+    display: block; /* This is a magic trick to center images */
+    margin: 0 auto; 
+    max-width: 100%; /* Ensures the image doesn't overflow the screen */
+    border-radius: 10px; /* Rounds the corners of the image */
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2); /* Adds a cool shadow effect */
+}
+
+/* 4. TARGETING THE TABLE */
+table {
+    width: 100%; /* Makes the table stretch to fit the page */
+    border-collapse: collapse; /* Squishes the double borders into single lines */
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px; /* Gives the text inside the table room to breathe */
+    border-bottom: 1px solid #ddd; /* Light grey line between rows */
+    text-align: left; /* Aligns text to the left */
+}
+
+th {
+    background-color: #e67e22; /* Orange background for header row */
+    color: white; /* White text for header row */
+}
+
+/* 5. TARGETING THE FOOTER */
+footer {
+    text-align: center; /* Centers the text */
+    margin-top: 40px; /* Pushes it down from the table */
+    font-size: 14px;
+    color: #777; /* Grey text */
+    font-style: italic;
+}/* 1. THE ID SELECTOR (Hashtag) */
+/* This targets ONLY the element with id="main-title" */
+#main-title {
+    color: darkblue; /* Overrides the orange color */
+    font-size: 50px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3); /* Adds a cool 3D shadow to the text */
+}
+
+/* 2. THE CLASS SELECTOR (Dot) */
+/* This targets ONLY the table with class="nutrition-table" */
+.nutrition-table {
+    background-color: #ffffff; /* Pure white background */
+    border: 3px solid darkblue; /* Thick blue border */
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1); /* A shadow around the whole table */
+}
+
+/* Notice how I can target specific elements INSIDE a class */
+.nutrition-table th {
+    background-color: darkblue; /* Changes just the header of THIS table */
+}
